@@ -26,10 +26,7 @@ The app is designed with smooth navigation, optimized performance, and elegant U
 |-------|---------|-------|  
 | ![Azkar](screenshots/islami_azkar_tab.png) | ![Tasbeeh](screenshots/islami_sebha_tab.png) | ![Radio](screenshots/islami_radio_tab.png) |  
 
-> ضع صورك داخل فولدر باسم **screenshots/** في الروت بتاع المشروع.
-
 ---
-
 ## Tech Stack
 
 - **Framework**: Flutter (Dart)
